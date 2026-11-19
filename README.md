@@ -13,10 +13,10 @@ I like building things end to end: from the data structures and the database und
 
 ### Tech I've worked with
 
-**Languages:** Java · C++ · TypeScript · JavaScript · SQL
-**Front end:** React · Next.js · Material UI
-**Databases:** MySQL · Oracle
-**Tools:** Git · GitHub · NetBeans · VS Code
+- **Languages:** Java · C++ · TypeScript · JavaScript · SQL
+- **Front end:** React · Next.js · Material UI
+- **Databases:** MySQL · Oracle
+- **Tools:** Git · GitHub · NetBeans · VS Code
 
 ---
 
