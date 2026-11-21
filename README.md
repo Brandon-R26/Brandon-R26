@@ -1,33 +1,103 @@
-## Hi, I'm Brandon Hernández 👋
+<div align="center">
 
-Computer Systems Engineering student at **UNITEC** (Universidad Tecnológica Centroamericana), Honduras.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=210&section=header&text=Brandon%20Hern%C3%A1ndez&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Computer%20Systems%20Engineering%20Student%20%C2%B7%20UNITEC&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Brandon Hernández — Computer Systems Engineering Student at UNITEC" />
 
-I like building things end to end: from the data structures and the database underneath to the interface people actually use. Lately I've been working on web front ends with Next.js and on compilers in C++.
+<a href="https://github.com/Brandon-R26">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Back-end+with+Node.js+%C2%B7+Express+%C2%B7+MongoDB;Front-end+with+Next.js+%C2%B7+TypeScript;Data+structures+%26+compilers+in+Java+and+C%2B%2B" alt="Back-end with Node.js · Express · MongoDB — Front-end with Next.js · TypeScript — Data structures & compilers in Java and C++" />
+</a>
 
-### Featured projects
+<br/>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Rapicredit-Frontend](https://github.com/Brandon-R26/Rapicredit-Frontend) | Admin portal for a loan company: clients, loan requests, loans, payments, collectors and interest rates. Team project of four. | Next.js · React · TypeScript · Material UI |
-| [Proyecto_Estru_II](https://github.com/Brandon-R26/Proyecto_Estru_II) | Desktop file manager for fixed-length records, with a B-tree index and free-space reuse (avail list). | Java · Swing |
+<img src="https://img.shields.io/badge/📍_Honduras-0f172a?style=flat-square" alt="Honduras" />
+<img src="https://img.shields.io/badge/🎓_UNITEC-1e3a8a?style=flat-square" alt="UNITEC" />
+<img src="https://img.shields.io/badge/⚙️_Back--end_·_Full--stack-0ea5e9?style=flat-square" alt="Back-end and full-stack" />
 
-### Tech I've worked with
+</div>
 
-- **Languages:** Java · C++ · TypeScript · JavaScript · SQL
-- **Front end:** React · Next.js · Material UI
-- **Databases:** MySQL · Oracle
-- **Tools:** Git · GitHub · NetBeans · VS Code
+<br/>
 
----
+### 👋 About me
+
+I'm a Computer Systems Engineering student at **UNITEC** (Universidad Tecnológica Centroamericana) who enjoys the part of software people don't see: the business rules, the data model and the jobs that keep everything consistent. Most of my recent work is a **Node.js + MongoDB back end for a loan company**, where I built loans, payments, amortization schedules and month-end financial reports.
+
+<br/>
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,mongodb,firebase,jest,nextjs,react,materialui,java,cpp,mysql,git&theme=dark&perline=14" alt="JavaScript, TypeScript, Node.js, Express, MongoDB, Firebase, Jest, Next.js, React, Material UI, Java, C++, MySQL, Git" />
+</p>
+
+<br/>
+
+### 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⭐ Rapicredit — Back end
+**REST API for a loan company's back office.** Team project; I'm the second-largest contributor (44 commits).
+
+What I built:
+- Loans, amortization schedules and payment application, with validation against overpayment
+- Recalculating the schedule when the payment frequency changes, and re-issuing a loan
+- **Month-end close** with PDF and Excel reports
+- Printable **account statements**
+- Scheduled job that flags **overdue loans** automatically
+- Financial summary endpoint, permission middleware and soft-delete
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Firebase_Auth-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase Auth" />
+<img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
+<img src="https://img.shields.io/badge/node--cron-1e3a8a?style=flat-square" alt="node-cron" />
+<img src="https://img.shields.io/badge/PDFKit_·_ExcelJS-0ea5e9?style=flat-square" alt="PDFKit and ExcelJS" />
+
+🔒 *Private team repository. Code walkthrough available on request.*
+
+</td>
+<td width="50%" valign="top">
+
+#### 💻 [Rapicredit — Front end](https://github.com/Brandon-R26/Rapicredit-Frontend)
+**Admin portal for the same system:** clients, loan requests, loans, payments, collectors and interest rates. Team of four.
+
+What I built:
+- Project setup and base layout
+- Visual template and theme
+- Typed API client that connects the UI to the back end
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI" />
+
+<br/><br/>
+
+#### 🌳 [Standard File Manager](https://github.com/Brandon-R26/Proyecto_Estru_II)
+**Desktop file manager for fixed-length records**, with a B-tree index on the primary key and free-space reuse through an avail list.
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Swing-5382A1?style=flat-square" alt="Swing" />
+<img src="https://img.shields.io/badge/B--tree-1e3a8a?style=flat-square" alt="B-tree" />
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 <details>
-<summary><b>En español</b></summary>
+<summary><b>🇭🇳 En español</b></summary>
+<br/>
 
-Estudiante de Ingeniería en Sistemas Computacionales en **UNITEC**, Honduras.
+Estudiante de Ingeniería en Sistemas Computacionales en **UNITEC**, Honduras. Me gusta la parte del software que no se ve: las reglas de negocio, el modelo de datos y los procesos que mantienen todo consistente.
 
-Me gusta construir las cosas de punta a punta: desde las estructuras de datos y la base de datos hasta la interfaz que usa la gente. Últimamente he trabajado en front ends con Next.js y en compiladores en C++.
-
-- **Rapicredit-Frontend:** portal administrativo para una financiera (clientes, solicitudes, préstamos, pagos, cobradores y tasas). Proyecto en equipo de cuatro personas.
-- **Proyecto_Estru_II:** gestor de archivos de registros de longitud fija, con índice en árbol B y reutilización de espacio libre (avail list).
+- **Rapicredit — Back end** (Node.js, Express, MongoDB): API de una financiera, en equipo. Soy el segundo que más aportó. Hice préstamos y amortización, aplicación de pagos, recálculo por cambio de frecuencia, rehacer un préstamo, cierre mensual con reportes en PDF y Excel, estado de cuenta, la tarea automática que marca préstamos en mora, el resumen financiero, el middleware de permisos y el borrado lógico. *Repositorio privado del equipo.*
+- **Rapicredit — Front end** (Next.js, TypeScript, Material UI): portal administrativo del mismo sistema. Hice la base del proyecto, la plantilla visual y el cliente de la API.
+- **Standard File Manager** (Java): gestor de archivos de registros de longitud fija con índice en árbol B y avail list.
 
 </details>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="" />
