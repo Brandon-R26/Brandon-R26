@@ -75,12 +75,19 @@ What I built:
 
 <br/><br/>
 
-#### 🌳 [Standard File Manager](https://github.com/Brandon-R26/Proyecto_Estru_II)
-**Desktop file manager for fixed-length records**, with a B-tree index on the primary key and free-space reuse through an avail list.
+#### ☕ [CafeCode](https://github.com/Brandon-R26/CafeCode)
+**Web platform for learning Python by automating a Honduran coffee farm.** Students move their farm worker by writing code, and each concept (loops, functions, classes) unlocks when the farm needs it. Team of three.
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Swing-5382A1?style=flat-square" alt="Swing" />
-<img src="https://img.shields.io/badge/B--tree-1e3a8a?style=flat-square" alt="B-tree" />
+What I built (the Python side):
+- Project skeleton, plan and the contract between the interpreter and the game
+- Farm simulation, running the student's Python in the browser with Skulpt
+- Interpreter that turns that code into actions for the game
+- 8 levels with lessons and verifiers, from variables to classes and inheritance
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Skulpt-1e3a8a?style=flat-square" alt="Skulpt" />
 
 </td>
 </tr>
@@ -96,7 +103,7 @@ Estudiante de Ingeniería en Sistemas Computacionales en **UNITEC**, Honduras. M
 
 - **[Rapicredit — Back end](https://github.com/AleCard03/rapicredit-backend)** (Node.js, Express, MongoDB): API de una financiera, en equipo. Soy el segundo que más aportó. Hice préstamos y amortización, aplicación de pagos, recálculo por cambio de frecuencia, rehacer un préstamo, cierre mensual con reportes en PDF y Excel, estado de cuenta, la tarea automática que marca préstamos en mora, el resumen financiero, el middleware de permisos y el borrado lógico. [Ver repositorio](https://github.com/AleCard03/rapicredit-backend).
 - **Rapicredit — Front end** (Next.js, TypeScript, Material UI): portal administrativo del mismo sistema. Hice la base del proyecto, la plantilla visual y el cliente de la API.
-- **Standard File Manager** (Java): gestor de archivos de registros de longitud fija con índice en árbol B y avail list.
+- **[CafeCode](https://github.com/Brandon-R26/CafeCode)** (Python, JavaScript, React): plataforma para aprender Python automatizando un cafetal hondureño, en equipo. Hice la parte de Python: la simulación de la finca, el intérprete con Skulpt que convierte el código del estudiante en acciones y los 8 niveles con sus lecciones y verificadores.
 
 </details>
 
