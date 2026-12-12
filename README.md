@@ -36,7 +36,7 @@ I'm a Computer Systems Engineering student at **UNITEC** (Universidad Tecnológi
 <tr>
 <td width="50%" valign="top">
 
-#### ⭐ Rapicredit — Back end
+#### ⭐ [Rapicredit — Back end](https://github.com/AleCard03/rapicredit-backend)
 **REST API for a loan company's back office.** Team project; I'm the second-largest contributor (44 commits).
 
 What I built:
@@ -55,7 +55,7 @@ What I built:
 <img src="https://img.shields.io/badge/node--cron-1e3a8a?style=flat-square" alt="node-cron" />
 <img src="https://img.shields.io/badge/PDFKit_·_ExcelJS-0ea5e9?style=flat-square" alt="PDFKit and ExcelJS" />
 
-🔒 *Private team repository. Code walkthrough available on request.*
+🔗 [View the repository](https://github.com/AleCard03/rapicredit-backend) · [My commits](https://github.com/AleCard03/rapicredit-backend/commits/main?author=Brandon-R26)
 
 </td>
 <td width="50%" valign="top">
@@ -94,7 +94,7 @@ What I built:
 
 Estudiante de Ingeniería en Sistemas Computacionales en **UNITEC**, Honduras. Me gusta la parte del software que no se ve: las reglas de negocio, el modelo de datos y los procesos que mantienen todo consistente.
 
-- **Rapicredit — Back end** (Node.js, Express, MongoDB): API de una financiera, en equipo. Soy el segundo que más aportó. Hice préstamos y amortización, aplicación de pagos, recálculo por cambio de frecuencia, rehacer un préstamo, cierre mensual con reportes en PDF y Excel, estado de cuenta, la tarea automática que marca préstamos en mora, el resumen financiero, el middleware de permisos y el borrado lógico. *Repositorio privado del equipo.*
+- **[Rapicredit — Back end](https://github.com/AleCard03/rapicredit-backend)** (Node.js, Express, MongoDB): API de una financiera, en equipo. Soy el segundo que más aportó. Hice préstamos y amortización, aplicación de pagos, recálculo por cambio de frecuencia, rehacer un préstamo, cierre mensual con reportes en PDF y Excel, estado de cuenta, la tarea automática que marca préstamos en mora, el resumen financiero, el middleware de permisos y el borrado lógico. [Ver repositorio](https://github.com/AleCard03/rapicredit-backend).
 - **Rapicredit — Front end** (Next.js, TypeScript, Material UI): portal administrativo del mismo sistema. Hice la base del proyecto, la plantilla visual y el cliente de la API.
 - **Standard File Manager** (Java): gestor de archivos de registros de longitud fija con índice en árbol B y avail list.
 
